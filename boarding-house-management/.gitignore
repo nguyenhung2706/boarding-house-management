@@ -1,0 +1,24 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+TestResults/
+*.dll
+*.exe
+*.pdb
+# Local secrets and backups
+.env
+.env.*
+*.local
+*.bak
+*.dump
+*.log
+Thumbs.db
+.DS_Store
